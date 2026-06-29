@@ -1,0 +1,13 @@
+data/*.shp
+data/*.dbf
+data/*.shx
+data/*.prj
+data/*.csv
+data/*.xlsx
+data/*.tif
+data/*.geojson
+data/*.txt
+!data/README.md
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
